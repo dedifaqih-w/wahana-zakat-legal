@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Wahana Zakat App</title>
+    <style>
+        :root {
+            --primary-color: #2E7D32; /* Hijau Zakat */
+            --text-color: #333;
+            --bg-color: #f9f9f9;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            margin-top: 25px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .date {
+            color: #666;
+            font-style: italic;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* Language Switcher Button Styles */
+        .lang-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+
+        .btn-lang {
+            padding: 8px 16px;
+            border: 1px solid var(--primary-color);
+            background: white;
+            color: var(--primary-color);
+            cursor: pointer;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .btn-lang.active {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        /* Mobile Optimization */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button class="btn-lang active" onclick="switchLang('id')" id="btn-id">Bahasa Indonesia</button>
+        <button class="btn-lang" onclick="switchLang('en')" id="btn-en">English</button>
+    </div>
+
+    <div id="content-id">
+        <h1>Kebijakan Privasi</h1>
+        <span class="date">Terakhir Diperbarui: 6 Februari 2026</span>
+
+        <p>Terima kasih telah menggunakan <strong>Aplikasi Wahana Zakat</strong> ("Aplikasi"). Kami menghargai privasi Anda dan berkomitmen untuk melindunginya. Kebijakan Privasi ini menjelaskan bagaimana <strong>WahanaTech</strong> ("Kami") mengelola informasi Anda sesuai dengan ketentuan Google Play Store.</p>
+
+        <h2>1. Informasi yang Kami Kumpulkan</h2>
+        <p>Aplikasi ini dirancang untuk mengutamakan privasi pengguna dengan meminimalkan pengumpulan data pribadi.</p>
+        <ul>
+            <li><strong>Data Input (Lokal)</strong>: Semua data harta, pendapatan, riwayat perhitungan, dan koin/streak disimpan <strong>hanya di memori internal perangkat Anda</strong> (Shared Preferences). Kami tidak memiliki akses ke data ini dan tidak mengunggahnya ke server eksternal.</li>
+            <li><strong>Data Analitik & Identifikasi</strong>:
+                <ul>
+                    <li><strong>Google AdMob</strong>: Mengakses Advertising ID (AAID) dan alamat IP untuk personalisasi iklan.</li>
+                    <li><strong>Firebase Analytics</strong>: Mengumpulkan data penggunaan anonim (misal: fitur yang sering dibuka) untuk membantu pengembangan aplikasi.</li>
+                    <li><strong>Firebase Crashlytics</strong>: Mengumpulkan laporan kerusakan teknis secara anonim agar kami dapat memperbaiki bug dengan cepat.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>2. Izin Perangkat</h2>
+        <p>Aplikasi meminta izin berikut untuk berfungsi maksimal:</p>
+        <ul>
+            <li><strong>Notifikasi & Alarm</strong>: Untuk mengirimkan pengingat zakat harian dan update harga emas tepat waktu.</li>
+            <li><strong>Akses Internet</strong>: Untuk mengambil harga emas real-time dan memuat iklan/analitik.</li>
+        </ul>
+
+        <h2>3. Layanan Pihak Ketiga</h2>
+        <p>Aplikasi ini menggunakan layanan Google berikut yang tunduk pada <a href="https://policies.google.com/privacy" target="_blank">Kebijakan Privasi Google</a>:</p>
+        <ul>
+            <li><strong>Google AdMob</strong> (Iklan)</li>
+            <li><strong>Firebase</strong> (Analitik & Laporan Crash)</li>
+        </ul>
+        <p>Anda dapat menonaktifkan personalisasi iklan melalui pengaturan perangkat Anda.</p>
+
+        <h2>4. Privasi Anak-Anak</h2>
+        <p>Aplikasi ini <strong>tidak secara sengaja</strong> mengumpulkan informasi pribadi dari anak-anak di bawah usia 13 tahun. Jika Anda adalah orang tua dan menyadari bahwa anak Anda telah memberikan data pribadi kepada layanan pihak ketiga kami melalui aplikasi ini, silakan hubungi kami. <strong>Jika kami mengetahui telah mengumpulkan data pribadi dari anak di bawah 13 tahun, kami akan segera mengambil langkah-langkah untuk menghapus informasi tersebut dari server mitra pihak ketiga kami.</strong></p>
+
+        <h2>5. Keamanan & Penghapusan Data</h2>
+        <ul>
+            <li><strong>Keamanan</strong>: Data Anda tersimpan lokal, sehingga keamanannya bergantung pada keamanan fisik perangkat Anda.</li>
+            <li><strong>Penghapusan</strong>: Anda dapat menghapus seluruh data aplikasi kapan saja melalui menu <strong>Pengaturan > Reset Setelan</strong>. Karena kami tidak menyimpan data di server, menghapus aplikasi juga akan menghapus data lokal secara permanen.</li>
+        </ul>
+
+        <h2>6. Hubungi Kami</h2>
+        <p>Jika Anda memiliki pertanyaan tentang kebijakan ini, silakan hubungi pengembang melalui:</p>
+        <ul>
+            <li><strong>Email</strong>: <a href="mailto:wahana@wahanatech.my.id">wahana@wahanatech.my.id</a></li>
+            <li><strong>Menu</strong>: Tentang Aplikasi di dalam sistem.</li>
+        </ul>
+
+        <hr style="margin-top: 30px; border: 0; border-top: 1px solid #eee;">
+        <p style="text-align: center; color: #888; font-size: 0.9em;">Dengan menggunakan aplikasi ini, Anda menyetujui ketentuan dalam Kebijakan Privasi ini.</p>
+    </div>
+
+    <div id="content-en" class="hidden">
+        <h1>Privacy Policy</h1>
+        <span class="date">Last Updated: February 6, 2026</span>
+
+        <p>Thank you for using the <strong>Wahana Zakat App</strong> ("App"). We value your privacy and are committed to protecting it. This Privacy Policy explains how <strong>WahanaTech</strong> ("We/Us") manages your information in compliance with Google Play Store requirements.</p>
+
+        <h2>1. Information We Collect</h2>
+        <p>The App is designed with a privacy-first approach, minimizing personal data collection.</p>
+        <ul>
+            <li><strong>Input Data (Local)</strong>: All wealth, income, calculation history, and streak data are stored <strong>only on your device's internal memory</strong> (Shared Preferences). We do not have access to this data and do not upload it to any external servers.</li>
+            <li><strong>Analytical Data & Identifiers</strong>:
+                <ul>
+                    <li><strong>Google AdMob</strong>: Accesses the Advertising ID (AAID) and IP address for ad personalization.</li>
+                    <li><strong>Firebase Analytics</strong>: Collects anonymous usage data (e.g., frequently used features) to help improve the app.</li>
+                    <li><strong>Firebase Crashlytics</strong>: Collects anonymous technical crash reports to help us fix bugs quickly.</li>
+                </ul>
+            </li>
+        </ul>
+
+        <h2>2. Device Permissions</h2>
+        <p>The App requests the following permissions for optimal functionality:</p>
+        <ul>
+            <li><strong>Notifications & Alarms</strong>: To send daily zakat reminders and gold price updates on time.</li>
+            <li><strong>Internet Access</strong>: To fetch real-time gold prices and load advertisements/analytics.</li>
+        </ul>
+
+        <h2>3. Third-Party Services</h2>
+        <p>This App uses the following Google services subject to the <a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a>:</p>
+        <ul>
+            <li><strong>Google AdMob</strong> (Advertising)</li>
+            <li><strong>Firebase</strong> (Analytics & Crash Reporting)</li>
+        </ul>
+        <p>You can manage or reset your Advertising ID via your Android device settings.</p>
+
+        <h2>4. Children's Privacy</h2>
+        <p>This App <strong>does not knowingly</strong> collect personal information from children under the age of 13. If you are a parent and are aware that your child has provided personal data to our third-party services through this app, please contact us. <strong>If we become aware that we have collected personal data from a child under 13, we will take immediate steps to delete such information from our third-party partner servers.</strong></p>
+
+        <h2>5. Security & Data Deletion</h2>
+        <ul>
+            <li><strong>Security</strong>: Your data is stored locally, so its security depends on your physical device's security.</li>
+            <li><strong>Deletion</strong>: You can delete all app data at any time via the <strong>Settings > Reset Settings</strong> menu. Since we do not store data on servers, uninstalling the app will also permanently delete all local data.</li>
+        </ul>
+
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions regarding this policy, please contact the developer at:</p>
+        <ul>
+            <li><strong>Email</strong>: <a href="mailto:wahana@wahanatech.my.id">wahana@wahanatech.my.id</a></li>
+            <li><strong>Menu</strong>: About App section within the system.</li>
+        </ul>
+
+        <hr style="margin-top: 30px; border: 0; border-top: 1px solid #eee;">
+        <p style="text-align: center; color: #888; font-size: 0.9em;">By using this app, you agree to the terms in this Privacy Policy.</p>
+    </div>
+</div>
+
+<script>
+    function switchLang(lang) {
+        const contentId = document.getElementById('content-id');
+        const contentEn = document.getElementById('content-en');
+        const btnId = document.getElementById('btn-id');
+        const btnEn = document.getElementById('btn-en');
+
+        if (lang === 'id') {
+            contentId.classList.remove('hidden');
+            contentEn.classList.add('hidden');
+            btnId.classList.add('active');
+            btnEn.classList.remove('active');
+        } else {
+            contentId.classList.add('hidden');
+            contentEn.classList.remove('hidden');
+            btnId.classList.remove('active');
+            btnEn.classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>
